@@ -65,3 +65,9 @@ target/
 
 # Minimesos working directory
 .minimesos
+
+# AI agent local state (never commit)
+.claude/settings.local.json
+.claude/*.local.*
+.opencode/
+.github/copilot/settings.local.json
